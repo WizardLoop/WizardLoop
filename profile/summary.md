@@ -6,8 +6,8 @@ Figures update with the cards; an unsuccessful refresh keeps the previous comple
 ## GitHub stats
 
 - Total Stars Earned: **82**
-- Total Commits (last year): **323**
-- Total PRs: **60**
+- Total Commits (last year): **325**
+- Total PRs: **61**
 - Total Issues: **2**
 - Contributed to (last year): **14**
 - GitHub Readme Stats grade: **B+**
@@ -35,9 +35,9 @@ GitHub contribution counts can include commits, issues, pull requests, and revie
 
 ## Recent public activity
 
-- [Pushed updates to WizardLoop/shabbat 2026-11-26](https://github.com/WizardLoop/shabbat)
-- [Pushed updates to WizardLoop/shabbat 2026-11-26](https://github.com/WizardLoop/shabbat)
-- [Pushed updates to WizardLoop/shabbat 2026-11-26](https://github.com/WizardLoop/shabbat)
+- [Pushed updates to WizardLoop/telegram- draft-pocket 2026-12-11](https://github.com/WizardLoop/telegram-draft-pocket)
+- [Pushed updates to WizardLoop/telegram- draft-pocket 2026-12-11](https://github.com/WizardLoop/telegram-draft-pocket)
+- [Published a release (v3.2.1) in WizardLoop/shabbat 2026-12-11](https://github.com/WizardLoop/shabbat/releases)
 
 The activity feed includes at most three public events from the past 90 days.
 Profile-repository updates and common automation bots are excluded.
