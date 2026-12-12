@@ -27,6 +27,7 @@ Language percentages describe analyzed repository content, not proficiency or co
 
 The isometric view covers the last year of GitHub contributions. These totals may include private contribution aggregates visible to the existing metrics token; private project names are not shown.
 
+- Current streak 1 day
 - Best streak 4 days
 - Highest in a day at 45
 - Average per day at ~1.05
@@ -37,7 +38,7 @@ GitHub contribution counts can include commits, issues, pull requests, and revie
 
 - [Pushed updates to WizardLoop/telegram- draft-pocket 2026-12-11](https://github.com/WizardLoop/telegram-draft-pocket)
 - [Pushed updates to WizardLoop/telegram- draft-pocket 2026-12-11](https://github.com/WizardLoop/telegram-draft-pocket)
-- [Published a release (v3.2.1) in WizardLoop/shabbat 2026-12-11](https://github.com/WizardLoop/shabbat/releases)
+- [Pushed updates to WizardLoop/telegram- draft-pocket 2026-12-11](https://github.com/WizardLoop/telegram-draft-pocket)
 
 The activity feed includes at most three public events from the past 90 days.
 Profile-repository updates and common automation bots are excluded.
